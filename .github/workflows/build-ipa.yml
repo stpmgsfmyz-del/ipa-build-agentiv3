@@ -9,8 +9,8 @@ permissions:
   contents: write
 
 concurrency:
-  group: ipa-${{ github.ref }}-${{ github.run_id }}
-  cancel-in-progress: false
+  group: ipa-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   build:
